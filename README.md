@@ -26,13 +26,4 @@ The dataset used for this analysis is sourced from a CSV file named `taxi_trip.c
 
 1. **Data Cleaning**: Remove invalid rows and duplicates, convert datetime fields, and calculate trip durations.
 2. **Exploratory Data Analysis (EDA)**: Visualize fare amounts, trip distances, and payment type distributions using box plots and histograms.
-3. **Statistical Analysis**: Perform hypothesis testing to determine if there are significant differences between fare amounts based on payment types.
-
-## Technologies Used
-
-- Python
-- Pandas
-- Matplotlib
-- Seaborn
-- SciPy
-- Hypothesis Testing (t-test)
+3. **Statistical Analysis**: Perform hypothesis testing to determine if there are significant differences between fare amounts based on payment types
